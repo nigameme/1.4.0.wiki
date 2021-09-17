@@ -1,3 +1,4 @@
+**QRコードを紛失する方が多いので、ブラウザでお気に入り登録をお願いいたします。**
 ## 目次
 - [各部名称](https://github.com/nigameme/1.3.0-1/wiki#各部名称)
 - [使い方](https://github.com/nigameme/1.3.0-1/wiki#使い方)
